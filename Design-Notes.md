@@ -39,3 +39,7 @@ Choose [FT230X](https://statics3.seeedstudio.com/images/opl/datasheet/310070030.
 Possibly add TRNG.
 
 Something like [Infinite Noise TRNG](https://github.com/waywardgeek/infnoise)
+
+# Misc
+## Preferred Capacitors
+* Capacitor	302010024	YAGEO CC0402KRX7R8BB104	SMD CAP Ceramic 100nF-25V-10%-X7R	YAGEO	0402	0.01
