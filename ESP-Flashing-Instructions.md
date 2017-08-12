@@ -1,4 +1,3 @@
-# Flashing Instructions
 1. Get code [from MicroPython](https://micropython.org/download/#esp32)
 2. Erase flash
 
