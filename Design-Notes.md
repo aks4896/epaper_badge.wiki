@@ -33,6 +33,7 @@ Boost converter on battery selected is [ETA1036](https://statics3.seeedstudio.co
 
 
 # USB-to-Serial Converter
+Choose [FT230X](https://statics3.seeedstudio.com/images/opl/datasheet/310070030.pdf).
 
 # True Random Number Generator
 Possibly add TRNG.
