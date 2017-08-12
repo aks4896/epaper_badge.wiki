@@ -11,13 +11,15 @@
 # Power Supplies
 ## Power Budget
 * ESP32 - worst-case 240mA @ 3.3V ([datasheet page 28](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf))
-** Power supply must handle 500mA peaks
+* Power supply must handle 500mA peaks
 ## USB Power
 ## Battery Power
 ### Battery Selection
 Battery power is 1x AA battery (both NiMH and alkaline).
 
-Max battery current is 500mA * 5V/1.5V = 1.67A
+Peak battery current is 500mA * 5V/1.5V = 1.67A
+
+Nominal battery current: 250mA * 5V/1.5V = 833mA <-- This is what should be used for battery life calculations
 
 Typical capacities 
 ### Boost Converter
