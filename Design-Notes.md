@@ -23,9 +23,9 @@ Peak battery current is 500mA * 5V/1.5V = 1.67A
 Nominal battery current: 250mA * 5V/1.5V = 833mA <-- This is what should be used for battery life calculations
 
 [Typical capacities of alkaline batteries](https://www.powerstream.com/AA-tests.htm): 
-*2.0 AHr @ 100mA
-*1.2 AHr @ 500mA
-*0.95 AHr @ 1.0A
+* 2.0 AHr @ 100mA
+* 1.2 AHr @ 500mA
+* 0.95 AHr @ 1.0A
 ### Boost Converter
 Boost converter on battery selected is [ETA1036](https://statics3.seeedstudio.com/images/opl/datasheet/310030153.pdf), part is selected because it is in SeeedStudio's open parts list (OPL).
 * 40uA quiescent current
