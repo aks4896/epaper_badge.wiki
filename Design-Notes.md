@@ -30,10 +30,17 @@ Nominal battery current: 250mA * 5V/1.5V = 833mA <-- This is what should be used
 ### Battery Connector
 * [Keystone Catalog](http://keyelco.com/userAssets/file/M65p11.pdf)
 ### Boost Converter
-Boost converter on battery selected is [ETA1036](https://statics3.seeedstudio.com/images/opl/datasheet/310030153.pdf), part is selected because it is in SeeedStudio's open parts list (OPL).
+<strike>Boost converter on battery selected is [ETA1036](https://statics3.seeedstudio.com/images/opl/datasheet/310030153.pdf), part is selected because it is in SeeedStudio's open parts list (OPL) </strike>.
 * 40uA quiescent current
 * Need to design to full 2A
 
+Boost regulator requirements:
+* minimum switch current 1.5A (0.5A * 3.3V/1.1V)
+* Low quiescent current (< 50uA)
+* Synchronous (This could be waived)
+
+Possible parts:
+* Linear Tech: [LTC3528](http://www.linear.com/product/LTC3528)
 
 # USB-to-Serial Converter
 Choose [FT230X](https://statics3.seeedstudio.com/images/opl/datasheet/310070030.pdf).
