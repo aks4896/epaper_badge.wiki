@@ -55,3 +55,8 @@ Something like [Infinite Noise TRNG](https://github.com/waywardgeek/infnoise)
 * Capacitor	302010178	YAGEO CC0805KKX5R8BB106	SMD CAP Ceramic 10uF-25V-10%-X5R	YAGEO	0805	0.015
 * Capacitor	302010183       Murata GRM31CR60J107ME39L	SMD CAP Ceramic 100uF-6.3V-20%-X5R	Murata	1206	0.109
 * Capacitor	302020025	AVX TAJC107K010RNJ	SMD CAP Tantalum 100uF-10V 10%	AVX	AVX-C	0.125
+# References 
+* [ESP-WROVER-KIT V3](https://dl.espressif.com/dl/schematics/ESP-WROVER-KIT_SCH-3.pdf)
+* [ESP-WROVER-KIT V2](https://dl.espressif.com/dl/schematics/ESP-WROVER-KIT_SCH-2.pdf)
+* [ESP-WROVER-KIT V1](https://dl.espressif.com/dl/schematics/ESP32-DevKitJ-v1_sch.pdf)
+* [SHA 2017 Badge Design](https://github.com/SHA2017-badge/PCB)
