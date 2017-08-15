@@ -7,6 +7,14 @@ I choose ESP32 - because I said so.
 ## Selection
 
 ## Design
+### Bias Supply Design
+The E-paper display requires a positive and negative voltage rail.  There is a controller inside the display but power components need to be outside.
+
+This supply is a boost topology with another tap to generate a symetric (or mostly symetric) negative voltage.
+
+Another example of this supply is here: ![boost converter with additional negative rail](http://m.eet.com/media/1188717/powertip60_01.jpg)
+
+This supply has a current sense resistor on the low-side of the switching FET (signal RESE), the scale in the controller is unknown.
 
 # Power Supplies
 ## Power Budget
