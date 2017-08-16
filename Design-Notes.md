@@ -1,6 +1,6 @@
 # Processor
 ## Selection
-I choose ESP32 - because I said so.
+I choose [ESP32](https://espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) - because I said so.
 ## Design
 
 # E-paper Display
