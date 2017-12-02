@@ -53,6 +53,10 @@ Possible parts:
 # USB-to-Serial Converter
 Choose [FT230X](https://statics3.seeedstudio.com/images/opl/datasheet/310070030.pdf).
 
+In order to program it, certian pins need to be driven a certian way, this is unclear how to do with the lower-cost FT230X.  Good example of how it is done with ESP8266 is [here](http://www.limpkin.fr/index.php?post/2014/11/27/A-Development-Board-for-the-ESP8266-03).
+
+Another example (that I can't find the schematic is [here](https://github.com/kriswiner/ESP8285)). 
+
 # True Random Number Generator
 Possibly add TRNG.
 
